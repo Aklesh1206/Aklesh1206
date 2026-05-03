@@ -1,33 +1,99 @@
-#  Hi, I'm Aklesh Swain
+<h1 align="center">Hey there, I'm Aklesh Swain 👋</h1>
 
-###  Academic Profile
-* **Branch:** Computer science and Engineering
-* **Specialisation:** Artificial Intelligence and Machine Learning
-* **Year:** 1st Year (Focused on Digital Literacy & System Logic)
+<p align="center">
+  <b>AI & ML Enthusiast · Python Developer · Hackathon Competitor</b><br/>
+  <i>B.Tech CSE (AI & ML) @ VIT Bhopal University · Expected 2029</i>
+</p>
 
----
-
-### 
-> "I am working to evolve from a tech participant to a **literate engineer**, mastering the underlying logic of **AI systems** and **cloud deployment** to build software that is as robust as it is intelligent."
-
----
-
-###  Technical Toolkit
-* **Languages:** Python,HTML,CSS
-* **AI & ML:** Search Algorithms (A*), Minimax
-* **DevOps:**GitHub, Environment Management, Railway Deployment,AWS
----
-
-###  What I'm Learning Right Now
-*  Deep diving into **Fundamentals of AI** and heuristic search logic.
-*  Improving **Professional Documentation** and commit workflows.
-*  Optimizing backend structures for production-level web applications.
+<p align="center">
+  <a href="mailto:aklesh.swain@gmail.com">📧 aklesh.swain@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/aklesh-swain-85a">💼 LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Aklesh1206">🐙 GitHub</a>
+</p>
 
 ---
 
-###  Connect with Me
-* **GitHub:** [Aklesh1206](https://github.com/Aklesh1206)
-* **Status:** Open to collaborating on Python-based AI projects!
+## 🚀 About Me
+
+I'm a first-year CS student specializing in **Artificial Intelligence & Machine Learning**, passionate about building intelligent systems that solve real-world problems. I love participating in hackathons, experimenting with AI APIs, and turning ideas into working software.
+
+- 🔭 Currently building an **AI Chat Assistant** powered by conversational AI
+- 🧠 Interested in: Machine Learning, Data Analytics, and Software Development
+- 🏆 Hackathon competitor — placed **3rd** at a code contest organized by Enginow via Unstop
+- 📜 Certified in **Data Analytics & Forensic Technology** via Deloitte on Forage (2026)
+- 📍 Based in Bhopal, India
 
 ---
-*“The best way to understand a system is to build it.”*
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Tools & Platforms**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Kiro](https://img.shields.io/badge/Kiro-000000?style=flat-square&logoColor=white)
+
+**Core CS**
+
+`Problem Solving` · `Algorithms` · `Debugging`
+
+---
+
+## 📂 Featured Projects
+
+### 🔍 [Multimodal AI Copyright Detection System](https://github.com/Aklesh1206/copyright-deyection) *(Hackathon)*
+> An AI-powered system that detects copyright violations by analyzing multimodal inputs — text and images — to identify duplicate or protected content.
+
+`Python` `AI/ML` `Multimodal Analysis`
+
+---
+
+### 🛒 [Shop Inventory Management System](https://github.com/Aklesh1206/inventory-system)
+> A practical system to track product inventory, manage stock levels, and handle store operations efficiently.
+
+`Python` `SQL`
+
+---
+
+### 🤖 [AI Chat Assistant](https://github.com/Aklesh1206/chat-assistant) *(In Development)*
+> An AI-powered chatbot that assists users through natural conversational interaction, built on modern AI APIs.
+
+`Python` `AI APIs`
+
+---
+
+## 🏅 Achievements
+
+- 🥉 **3rd Rank** — Code Contest organized by Enginow via Unstop
+- 📊 **Data Analytics Job Simulation Certificate** — Deloitte via Forage (2026)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Aklesh1206&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aklesh1206&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
+</p>
+
+---
+
+## 🌱 Currently Learning
+
+- Deep diving into **Machine Learning** algorithms and model training
+- Exploring **AI APIs** and building smarter applications
+- Strengthening **Data Analytics** skills
+
+---
+
+<p align="center">
+  <i>"Building AI and software projects to solve real-world problems — one commit at a time."</i>
+</p>
